@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://yourportfolio.com/sitemap.xml
+
+# Disallow crawling of admin or private areas (if any)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Allow crawling of all public pages
+Allow: /
+Allow: /about
+Allow: /projects
+Allow: /experience
+Allow: /contact
+Allow: /resume.pdf
